@@ -92,16 +92,13 @@ export const PORTFOLIO_DATA = {
     index: "01",
     title: "About Me",
     photo: {
-      src: "/images/aiska-profile.jpg" as string | null,
+      src: "/images/aiska-portrait.jpg" as string | null,
       alt: "Portrait of Aiska Ramadya",
-      width: 224,
-      height: 224,
+      width: 576,
+      height: 720,
     },
     lead: "I’m Aiska, someone who enjoys exploring technology and turning ideas into something useful.",
-    paragraphs: [
-      "I’m curious about how technology works and how it can be used to solve problems in everyday life. I enjoy learning new things, exploring different tools, and understanding how ideas can be developed into practical solutions.",
-      "My interests include software development and data analytics. I enjoy working with Python and SQL, exploring mobile app development, and creating data visualizations using tools like Tableau and Power BI. I’m always looking for opportunities to learn, improve, and try something new.",
-    ] as const,
+    paragraphs: [] as readonly string[],
   },
   skills: {
     index: "02",
